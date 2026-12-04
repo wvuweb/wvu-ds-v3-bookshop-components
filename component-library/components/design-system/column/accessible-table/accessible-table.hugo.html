@@ -1,0 +1,25 @@
+<div class="table-responsive mb-4">
+  <table class="table{{ if .striped }} table-striped{{ end }}{{ if .bordered }} table-bordered{{ end }}{{ if .small }} table-sm{{ end }}">
+    {{ with .caption }}
+      <caption class="caption-top">{{ . }}</caption>
+    {{ end }}
+    {{ if .headers }}
+      <thead>
+        <tr>
+          {{ range .headers }}
+            <th scope="col">{{ .text }}</th>
+          {{ end }}
+        </tr>
+      </thead>
+    {{ end }}
+    <tbody>
+      {{ range .rows }}
+        <tr>
+          {{ range .cells }}
+            <td>{{ .text }}</td>
+          {{ end }}
+        </tr>
+      {{ end }}
+    </tbody>
+  </table>
+</div>
