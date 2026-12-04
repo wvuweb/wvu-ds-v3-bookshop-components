@@ -16,8 +16,8 @@ blueprint:
     - text: Column 2
   rows:
     - cells:
-        - text: Cell 1
-        - text: Cell 2
+        - cell_text: Cell 1
+        - cell_text: Cell 2
   striped: false
   bordered: false
   small: false
@@ -78,4 +78,4 @@ _structures:
     values:
       - label: "Cell"
         value:
-          call_text:
+          cell_text:

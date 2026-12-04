@@ -16,7 +16,7 @@
       {{ range .rows }}
         <tr>
           {{ range .cells }}
-            <td>{{ .cell_text }}</td>
+            <td>{{ .cell_text | markdownify }}</td>
           {{ end }}
         </tr>
       {{ end }}
