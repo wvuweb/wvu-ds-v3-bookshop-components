@@ -73,11 +73,12 @@ _structures:
             type: array
             options:
               structures: _structures.cell
-  cell:
-    values:
-      - label: "Cell"
-        value:
-          cell_text:
-        _inputs:
-          cell_text:
-            type: markdown
+        _structures:
+          cell:
+            values:
+              - label: "Cell"
+                value:
+                  cell_text:
+                _inputs:
+                  cell_text:
+                    type: markdown
