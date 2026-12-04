@@ -35,6 +35,11 @@ _inputs:
     comment: >-
       Required for accessibility — briefly describes what the table shows to
       screen reader users. Displays above the table.
+  cells:
+    label: Cells
+    type: array
+    options:
+      structures: _structures.cell
   headers:
     label: Column Headers
     type: array
@@ -67,12 +72,6 @@ _structures:
       - label: "Row"
         value:
           cells:
-        _inputs:
-          cells:
-            label: Cells
-            type: array
-            options:
-              structures: _structures.cell
   cell:
     values:
       - label: "Cell"
