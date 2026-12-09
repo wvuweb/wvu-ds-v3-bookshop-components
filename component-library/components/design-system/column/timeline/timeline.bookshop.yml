@@ -16,9 +16,8 @@ blueprint:
     - title: Item 1 Title
       image:
       alt_text:
-      date: January 1, 2027
-      time: 12:00 pm
-      icon: clock
+      date: January 1, 2027 12:00 PM
+      icon: 
       text: Item 1 text.
       ctas:
   postscript:
@@ -70,7 +69,7 @@ _inputs:
     options:
       structures: _structures.links
   date:
-    type: text
+    label: Date or Time Period
   image:
     type: image
     options:
@@ -104,9 +103,8 @@ _inputs:
       underline: true
       code: true
       style: /assets/scss/custom/_content.scss
-  time:
-    options:
-      timezone: America/New_York
+  title:
+    label: Event Title
   settings:
     config:
       name: timeline
