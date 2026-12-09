@@ -66,7 +66,7 @@
             {{ else }}
               <h3 id="{{ .title | urlize }}" class="h2 pt-2"><span class="wvu-b-font-adjust">{{ .title }}</span></h3>
             {{ end }}
-            {{ if .date }}
+            {{ with .date }}
               <p class="lead fs-5 mb-2">{{ . }}</p>
             {{ end }}
 

@@ -15,9 +15,9 @@ blueprint:
   copy:
   ctas:
   items:
-    - title: Item 1 Title
-      date: January 1, 2027
-      icon: clock
+    - title: Event 1 Title
+      date: January 1, 2027 - 12:00 PM
+      icon: 
       text: Item 1 text.
       ctas:
       image:
