@@ -14,12 +14,12 @@ blueprint:
   aria_label:
   items:
     - title: Item 1 Title
-      image:
-      alt_text:
       date: January 1, 2027 12:00 PM
       icon: 
       text: Item 1 text.
       ctas:
+      image:
+      alt_text:
   postscript:
     copy:
   is_dynamic: false
@@ -70,6 +70,7 @@ _inputs:
       structures: _structures.links
   date:
     label: Date or Time Period
+    type: text
   image:
     type: image
     options:
