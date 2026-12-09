@@ -30,7 +30,7 @@
             {{ if .icon }}
               <span class="fa-regular fa-{{ .icon }} mx-auto" aria-hidden="true"></span>
             {{ else }}
-              <span class="fa-regular fa-clock mx-auto" aria-hidden="true"></span>
+              <span class="fa-regular fa-circle-check mx-auto" aria-hidden="true"></span>
             {{ end }}
           </div>
         </div> <!-- End icon -->
@@ -66,8 +66,8 @@
             {{ else }}
               <h3 id="{{ .title | urlize }}" class="h2 pt-2"><span class="wvu-b-font-adjust">{{ .title }}</span></h3>
             {{ end }}
-            {{ if or .date .time }}
-              <p class="lead fs-5 mb-2">{{ if .date }}{{ .date }}{{ end }}{{ if .time }} - {{ .time }}{{ end }}</p>
+            {{ if .date }}
+              <p class="lead fs-5 mb-2">{{ . }}</p>
             {{ end }}
 
             <p>{{ .text | markdownify }}</p>
@@ -101,17 +101,17 @@
     }
 
     .icon-container {
-        width: 80px !important; 
-        height: 80px !important; 
+        width: 65px !important; 
+        height: 65px !important; 
         border-radius: 50%;
-        left:-41px; 
+        left:-35.5px; 
         top:-0.5em;
     }
 
     .icon-circle {
-        width: 66px !important; 
-        height: 66px !important; 
+        width: 55px !important; 
+        height: 55px !important; 
         border-radius: 50%;
-        font-size: 1.5em;
+        font-size: 1.25em;
     }
 </style>
