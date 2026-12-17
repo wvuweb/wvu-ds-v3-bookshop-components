@@ -28,7 +28,12 @@
               </div>
               <script>
                 window.addEventListener('DOMContentLoaded', (event) => {
-                  new PagefindUI({ element: "#{{ .search_id }}", showSubResults: false, showImages: false });
+                  new PagefindUI({
+                    element: "#{{ .search_id }}",
+                    showSubResults: false,
+                    showImages: false,
+                    ranking: { termSimilarity: 10, pageLength: 0.25 }
+                  });
                   const searchBox = document.querySelector('#{{ .search_id }} .pagefind-ui__search-input');
                   searchBox.setAttribute("name", "{{ .search_id }}-input");
                 });

@@ -66,7 +66,12 @@
                     </div>
                     <script>
                       window.addEventListener('DOMContentLoaded', (event) => {
-                        new PagefindUI({ element: "#hero-search-topper", showSubResults: false, showImages: false });
+                        new PagefindUI({
+                          element: "#hero-search-topper",
+                          showSubResults: false,
+                          showImages: false,
+                          ranking: { termSimilarity: 10, pageLength: 0.25 }
+                        });
                         const searchBox = document.querySelector('#hero-search-topper .pagefind-ui__search-input');
                         searchBox.setAttribute("name", "hero-search-topper-input");
                       });
