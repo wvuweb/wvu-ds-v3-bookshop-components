@@ -102,6 +102,9 @@
                 {{ end }}
               </p>
             {{ end }}
+            {{ if $contact.build.render }}
+              <a href="{{ .RelPermalink }}" class="btn btn-sm wvu-b-btn mb-1">View Profile<span class="visually-hidden">: {{ $contact.name }}</span></a>
+            {{ end }}
           </div>
         {{ end }}
       {{ end }}
